@@ -22,6 +22,7 @@ y = np.array([15, 20, 25, 35, 60])
 indices = np.where(x >= y)
 
 print("Indices where x >= y:")
+
 print(indices[0])
 ## Output
 
