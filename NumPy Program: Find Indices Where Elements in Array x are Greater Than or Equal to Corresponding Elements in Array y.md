@@ -16,6 +16,7 @@ To write a Python program using **NumPy** that finds the indices where elements 
 import numpy as np
 
 x = np.array([10, 20, 30, 40, 50])
+
 y = np.array([15, 20, 25, 35, 60])
 
 indices = np.where(x >= y)
