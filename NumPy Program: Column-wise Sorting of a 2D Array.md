@@ -13,22 +13,23 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 
 ## 🧾 Program
 ```
-class Student:
-    def __init__(self):
-        self.a = name
+import numpy as np
 
-    def show(self):
-        print("This is non-parameterized constructor")
-        print("Welcome", self.a)
+a = np.array([[30, 10, 20],
+              [60, 40, 50],
+              [90, 70, 80]])
 
-name = input("Enter student name: ")
+b = np.sort(a, axis=0)
 
-obj = Student()
-obj.show()
+print("Original Array:")
+print(a)
+
+print("Sorted Array:")
+print(b)
 ```
 
 ## Output
-<img width="851" height="305" alt="image" src="https://github.com/user-attachments/assets/b65698b5-bee8-4e32-b32c-9f85f9a63b34" />
+<img width="630" height="380" alt="image" src="https://github.com/user-attachments/assets/3b88fc5b-0591-43c0-ad7a-2b494c517061" />
 
 ## Result
 Thus, the **NumPy** program sorts the elements in each column of a given 2D array in ascending order.
